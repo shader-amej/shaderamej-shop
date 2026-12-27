@@ -138,3 +138,40 @@ renderProducts();
 .popular-card .basket-btn{width:42px;min-width:42px;padding:9px 0;background:#eaf1e9;color:var(--green);border:1px solid #cbdacb;font-size:1rem}
 .popular-card .product-art{background:#fff}
 </style>
+
+
+<style>
+/* Product card layout and deep green typography */
+#productGrid .popular-card .product-info,
+#productGrid .popular-card h3,
+#productGrid .popular-card .price,
+.category-card .category-name {
+  color:#123522!important;
+}
+#productGrid .popular-card .product-actions {
+  display:flex!important;
+  flex-direction:row!important;
+  align-items:center!important;
+  gap:6px!important;
+  flex-wrap:nowrap!important;
+}
+#productGrid .popular-card .product-actions .order-now {
+  flex:1 1 auto!important;
+  width:auto!important;
+  min-width:0!important;
+  padding:9px 5px!important;
+  white-space:nowrap!important;
+  font-size:clamp(10px, 2.8vw, 13px)!important;
+  line-height:1.2!important;
+}
+#productGrid .popular-card .product-actions .basket-btn {
+  flex:0 0 34px!important;
+  width:34px!important;
+  min-width:34px!important;
+  height:36px!important;
+  padding:0!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+}
+</style>
