@@ -105,7 +105,29 @@ function toast(t){let n=document.createElement("div");n.textContent=t;n.style="p
 document.getElementById("year").textContent=new Date().getFullYear();
 if(CONFIG.whatsapp.match(/^8801\d{9}$/)){document.getElementById("phoneLabel").textContent="01865863312";document.getElementById("waLink").href="https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent("আসসালামু আলাইকুম, স্বাদের আমেজ থেকে পণ্য অর্ডার করতে চাই।")}else{document.getElementById("waLink").href="https://wa.me/?text="+encodeURIComponent("স্বাদের আমেজ থেকে অর্ডার করতে চাই।")}
 renderProducts();
-</script></body></html>
+</script>
+<style>
+/* Final green typography and green-gradient Order Now button */
+#productGrid .popular-card,
+#productGrid .popular-card .product-info,
+#productGrid .popular-card h3,
+#productGrid .popular-card .price,
+#productGrid .popular-card .muted,
+#productGrid .popular-card .tag{color:var(--green)!important}
+#productGrid .popular-card .order-now{
+  background:linear-gradient(135deg,#173d2b 0%,#2f7650 52%,#438d60 100%)!important;
+  color:#fff!important;
+  border:0!important;
+  box-shadow:0 5px 13px #173d2b26;
+}
+#productGrid .popular-card .basket-btn{
+  background:var(--gold)!important;
+  color:#26351e!important;
+  border:1px solid var(--gold-deep)!important;
+}
+</style>
+
+</body></html>
 <style>
 .popular-card,.popular-card .product-info,.popular-card h3,.popular-card .price{color:var(--green)}
 .popular-card .product-info{text-align:center}
