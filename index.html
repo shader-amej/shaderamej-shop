@@ -81,12 +81,13 @@ body{padding-bottom:0}
 <script>
 const CONFIG={whatsapp:"8801865863312",adminEmail:"shaderamej@gmail.com",currency:"৳"};
 const PRODUCTS=[
-{id:"gur",name:"খাঁটি খেজুরের গুড়",category:"খাঁটি খেজুরের গুড়",price:450,unit:"১ কেজি",image:"patali-gur.WEBP?v=2",desc:"ঐতিহ্যবাহী স্বাদের খেজুরের গুড়।"}
+{id:"jhola",name:"খাঁটি খেজুরের ঝোলা গুড়",category:"ঝোলা গুড়",price:null,unit:"",image:"gur-bag-1.jpg.WEBP?v=1",desc:"খাঁটি খেজুরের ঝোলা গুড়।"},
+{id:"foil",name:"ফয়েল পাটালি গুড়",category:"ফয়েল পাটালি",price:null,unit:"",image:"gur-bag-2.jpg.WEBP?v=1",desc:"যত্নে মোড়ানো খেজুরের ফয়েল পাটালি।"}
 ];
 let cart=[];
 const bn=n=>String(n).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);
 function money(n){return CONFIG.currency+bn(n)}
-function renderProducts(){document.getElementById("productGrid").innerHTML=PRODUCTS.map(p=>`<article class="product"><div class="product-art"><img src="${p.image}" alt="${p.name}" loading="lazy"></div><div class="product-info"><span class="tag">${p.category}</span><h3>${p.name}</h3><div class="muted">${p.desc}</div><div class="price">${money(p.price)} <span class="muted" style="font-size:.82rem;font-weight:400">/ ${p.unit}</span></div><div class="product-actions"><button class="btn outline" onclick="addCart('${p.id}')">কার্টে যোগ</button><button class="btn" onclick="buyNow('${p.id}')">এখনই কিনুন</button></div></div></article>`).join("")}
+function renderProducts(){document.getElementById("productGrid").innerHTML=PRODUCTS.map(p=>`<article class="product"><div class="product-art"><img src="${p.image}" alt="${p.name}" loading="lazy"></div><div class="product-info"><span class="tag">${p.category}</span><h3>${p.name}</h3><div class="muted">${p.desc}</div><div class="price">দাম জানতে WhatsApp-এ যোগাযোগ করুন</div><div class="product-actions"><a class="btn" href="https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent("আসসালামু আলাইকুম, "+p.name+" এর দাম জানতে চাই।")}" target="_blank" rel="noopener">দাম জানতে অর্ডার করুন</a></div></div></article>`).join("")}
 function addCart(id){let p=PRODUCTS.find(x=>x.id===id),x=cart.find(x=>x.id===id);if(x)x.qty++;else cart.push({id,qty:1});updateCount();toast(p.name+" কার্টে যোগ হয়েছে");}
 function buyNow(id){cart=[{id,qty:1}];updateCount();checkout()}
 function updateCount(){let n=bn(cart.reduce((s,x)=>s+x.qty,0));["cartCount","floatCartCount","dockCartCount"].forEach(id=>{let el=document.getElementById(id);if(el)el.textContent=n})}
