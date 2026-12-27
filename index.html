@@ -88,7 +88,7 @@ const PRODUCTS=[
 let cart=[];
 const bn=n=>String(n).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);
 function money(n){return CONFIG.currency+bn(n)}
-function renderProducts(){document.getElementById("productGrid").innerHTML=PRODUCTS.map(p=>`<article class="product"><div class="product-art"><img src="${p.image}" alt="${p.name}" loading="lazy"></div><div class="product-info"><span class="tag">${p.category}</span><h3>${p.name}</h3><div class="muted">${p.desc}</div><div class="price">${money(p.price)}</div><div class="product-actions"><a class="btn" href="https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent("আসসালামু আলাইকুম, "+p.name+" অর্ডার করতে চাই। দাম: "+money(p.price))}" target="_blank" rel="noopener">WhatsApp-এ অর্ডার করুন</a></div></div></article>`).join("")}
+function renderProducts(){document.getElementById("productGrid").innerHTML=PRODUCTS.map(p=>`<article class="product popular-card"><div class="product-art"><img src="${p.image}" alt="${p.name}" loading="lazy"></div><div class="product-info"><h3>${p.name}</h3><div class="price">${money(p.price)}</div><div class="product-actions"><a class="btn order-now" href="https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent("আসসালামু আলাইকুম, "+p.name+" অর্ডার করতে চাই। দাম: "+money(p.price))}" target="_blank" rel="noopener">Order Now</a><button class="btn basket-btn" type="button" data-id="${p.id}" onclick="addCart(this.dataset.id)" aria-label="কার্টে যোগ করুন">🛒</button></div></div></article>`).join("")}
 function addCart(id){let p=PRODUCTS.find(x=>x.id===id),x=cart.find(x=>x.id===id);if(x)x.qty++;else cart.push({id,qty:1});updateCount();toast(p.name+" কার্টে যোগ হয়েছে");}
 function buyNow(id){cart=[{id,qty:1}];updateCount();checkout()}
 function updateCount(){let n=bn(cart.reduce((s,x)=>s+x.qty,0));["cartCount","floatCartCount","dockCartCount"].forEach(id=>{let el=document.getElementById(id);if(el)el.textContent=n})}
@@ -106,3 +106,13 @@ document.getElementById("year").textContent=new Date().getFullYear();
 if(CONFIG.whatsapp.match(/^8801\d{9}$/)){document.getElementById("phoneLabel").textContent="01865863312";document.getElementById("waLink").href="https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent("আসসালামু আলাইকুম, স্বাদের আমেজ থেকে পণ্য অর্ডার করতে চাই।")}else{document.getElementById("waLink").href="https://wa.me/?text="+encodeURIComponent("স্বাদের আমেজ থেকে অর্ডার করতে চাই।")}
 renderProducts();
 </script></body></html>
+<style>
+.popular-card,.popular-card .product-info,.popular-card h3,.popular-card .price{color:var(--green)}
+.popular-card .product-info{text-align:center}
+.popular-card h3{margin:2px 0 8px;font-size:1.02rem;line-height:1.45}
+.popular-card .price{margin:6px 0 12px;font-weight:800}
+.popular-card .product-actions{display:flex;flex-direction:row;align-items:center;gap:7px}
+.popular-card .order-now{flex:1;background:var(--green);color:#fff}
+.popular-card .basket-btn{width:42px;min-width:42px;padding:9px 0;background:#eaf1e9;color:var(--green);border:1px solid #cbdacb;font-size:1rem}
+.popular-card .product-art{background:#fff}
+</style>
