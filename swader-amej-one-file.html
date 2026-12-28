@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173d2b">
+<title>স্বাদের আমেজ | খাঁটি স্বাদের বিশ্বস্ত ঠিকানা</title>
+<style>
+:root{--green:#173d2b;--green2:#24543d;--cream:#f7f4eb;--white:#fff;--ink:#1e2a22;--muted:#69756c;--line:#e5e8e1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Bengali","Hind Siliguri",sans-serif}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--green);font-size:1.28rem}.logo-img{width:58px;height:58px;object-fit:contain;border-radius:12px;background:#fff}.links{display:flex;gap:24px;color:#455349;font-size:.95rem}.nav-actions{display:flex;gap:10px;align-items:center}.btn{border:0;border-radius:10px;padding:12px 18px;background:var(--green);color:#fff;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px}.btn:hover{background:var(--green2)}.btn.outline{background:transparent;border:1px solid var(--green);color:var(--green)}.cart{position:relative}.count{background:#d8e4d9;color:var(--green);border-radius:20px;padding:2px 7px;font-size:.8rem}
+.hero{padding:54px 0 42px}.hero-box{background:var(--green);color:#fff;border-radius:24px;overflow:hidden;display:grid;grid-template-columns:1.1fr .9fr;min-height:360px}.hero-copy{padding:52px;align-self:center}.eyebrow{color:#d6e3d7;font-size:.9rem;letter-spacing:.04em}.hero h1{font-size:clamp(2rem,5vw,3.55rem);line-height:1.2;margin:14px 0}.hero p{color:#e0e9e1;line-height:1.8;max-width:520px}.hero-art{min-height:300px;background:linear-gradient(145deg,#e9e3d2,#d2ddc9);display:grid;place-items:center;color:var(--green);font-size:5rem}.hero-art span{font-size:1rem;display:block;text-align:center;margin-top:8px}
+section{padding:44px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:22px}.section-head h2{margin:0;color:var(--green);font-size:1.8rem}.section-head p{margin:6px 0 0;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}.product-art{height:190px;background:#e9eddf;display:grid;place-items:center;overflow:hidden}.product-art img{width:100%;height:100%;object-fit:contain;display:block}.product-info{padding:18px}.tag{display:inline-block;background:#edf3eb;color:var(--green);border-radius:30px;padding:5px 10px;font-size:.78rem}.product h3{margin:10px 0 5px}.muted{color:var(--muted)}.price{font-weight:800;color:var(--green);font-size:1.1rem;margin:12px 0}.product-actions{display:flex;gap:8px}.product-actions .btn{flex:1;padding:10px 12px;font-size:.9rem}
+.about{background:#fff}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.about-card{background:var(--cream);padding:30px;border-radius:18px;color:var(--green);font-size:3.2rem;text-align:center}.about p{line-height:1.9;color:var(--muted)}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:#fff;padding:22px;border-radius:16px;border:1px solid var(--line)}.feature b{display:block;color:var(--green);margin:8px 0}.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.review{background:#fff;padding:22px;border-radius:16px;border:1px solid var(--line);line-height:1.8}.stars{color:#9a7b35}.contact{background:var(--green);color:#fff}.contact p{color:#dbe6dc}.contact .btn{background:#fff;color:var(--green)}footer{padding:24px 0;background:#102b1e;color:#d5dfd6;text-align:center;font-size:.9rem}
+.modal-bg{position:fixed;inset:0;background:#0b1b12a8;display:none;align-items:center;justify-content:center;padding:16px;z-index:30}.modal{background:#fff;border-radius:18px;width:min(560px,100%);max-height:92vh;overflow:auto;padding:24px}.modal h2{margin-top:0;color:var(--green)}.field{display:grid;gap:6px;margin:12px 0}.field label{font-weight:650;font-size:.92rem}.field input,.field textarea{width:100%;padding:12px;border:1px solid #ccd5cc;border-radius:9px;background:#fff}.field textarea{min-height:80px}.modal-actions{display:flex;gap:10px;justify-content:end;margin-top:18px}.notice{font-size:.86rem;color:var(--muted);line-height:1.6}.mobile-menu{display:none}
+@media(max-width:760px){.links{display:none}.hero-box{grid-template-columns:1fr}.hero-copy{padding:32px 25px}.hero-art{min-height:180px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.features,.reviews{grid-template-columns:1fr 1fr}.product{border-radius:14px}.product-art{height:145px}.product-info{padding:12px}.product h3{font-size:1rem;line-height:1.45}.product-actions{flex-direction:column}.product-actions .btn{width:100%;padding:10px 8px}.about-grid{grid-template-columns:1fr}.nav{height:66px}.brand{font-size:1.05rem}.logo-img{width:46px;height:46px}.nav-actions .btn{padding:10px 12px}.section-head{align-items:start;flex-direction:column}}
+@media(max-width:380px){.grid{gap:8px}.product-art{height:125px}.product-info{padding:9px}.product h3{font-size:.92rem}.product-actions .btn{font-size:.82rem}}
+@media(max-width:480px){.hero{padding-top:24px}.hero-copy{padding:28px 22px}.hero h1{font-size:2rem}.section-head h2{font-size:1.5rem}}
+
+/* Premium storefront refresh */
+:root{--gold:#f2c94c;--gold-deep:#d9a91e}
+body{padding-bottom:0}
+.nav-actions .cart{background:var(--gold);color:#26351e;border:0;font-weight:800;box-shadow:0 5px 14px #c69b2633}
+.nav-actions .cart .count{background:#fff5cf;color:#5c4610}
+.hero{padding-top:38px}
+.hero-box{box-shadow:0 18px 45px #173d2b18}
+.hero-art{position:relative;min-height:360px;background:radial-gradient(circle at 50% 45%,#fff8df 0,#e6e9d8 55%,#d2ddc9 100%);display:flex;align-items:center;justify-content:center;gap:18px;padding:28px}
+.hero-art .gur-photo{width:48%;height:245px;object-fit:cover;border-radius:18px;box-shadow:0 14px 30px #172c1c30}
+.pack-mock{width:40%;height:260px;position:relative;border-radius:13px 13px 18px 18px;background:linear-gradient(110deg,#f8edc9,#fff9e9 48%,#e8d7a9);border:2px solid #d3b76b;box-shadow:8px 14px 24px #172c1c2b;transform:rotate(4deg);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px;text-align:center;color:#173d2b}
+.pack-mock:before{content:"";position:absolute;left:0;right:0;top:0;height:19px;background:repeating-linear-gradient(90deg,#b79b5d 0 5px,#f5e8bd 5px 9px);border-radius:10px 10px 0 0}
+.pack-seal{width:48px;height:48px;border-radius:50%;background:#173d2b;color:#f7e8b5;display:grid;place-items:center;font-size:1.4rem;margin:12px auto}
+.pack-mock strong{font-size:1.12rem;line-height:1.45}.pack-mock small{font-size:.72rem;margin-top:7px;color:#705c2d}
+.pack-mock em{font-style:normal;font-size:.7rem;border:1px solid #b79b5d;border-radius:20px;padding:4px 9px;margin-top:12px}
+.hero-copy .btn{background:var(--gold);color:#26351e;box-shadow:0 7px 18px #0d24183b}
+.product{box-shadow:0 8px 24px #1d38200b;transition:transform .2s,box-shadow .2s}
+.product:hover{transform:translateY(-3px);box-shadow:0 14px 30px #1d382018}
+.product-art{background:linear-gradient(135deg,#f1eddf,#e2eadc)}
+.product-actions .btn:not(.outline){background:var(--gold);color:#26351e}
+.product-actions .btn.outline{border-color:#d9c16c;color:#5c4810}
+.section-head h2{letter-spacing:-.02em}
+.about-card{background:linear-gradient(145deg,#f7f1df,#e7eddf);border:1px solid #e6dfc9}
+.feature,.review{box-shadow:0 7px 20px #173d2b09}
+.contact{background:linear-gradient(120deg,#173d2b,#24543d)}
+.float-cart{position:fixed;right:22px;bottom:24px;z-index:20;width:62px;height:62px;border:0;border-radius:50%;background:var(--gold);color:#25351d;box-shadow:0 8px 24px #152c1d44;font-size:1.65rem;display:grid;place-items:center}
+.float-cart .count{position:absolute;right:-3px;top:-3px;background:#173d2b;color:#fff;border:2px solid #fff;min-width:23px;text-align:center}
+.mobile-dock{display:none}
+@media(max-width:760px){
+ body{padding-bottom:76px}
+ .hero{padding-top:18px}
+ .hero-box{border-radius:19px}
+ .hero-art{min-height:230px;padding:20px;gap:12px}
+ .hero-art .gur-photo{height:170px;width:48%}
+ .pack-mock{height:185px;width:39%;padding:9px}
+ .pack-seal{width:36px;height:36px;font-size:1rem;margin:9px auto}
+ .pack-mock strong{font-size:.9rem}
+ .pack-mock small{font-size:.62rem}
+ .pack-mock em{font-size:.58rem;margin-top:8px}
+ .float-cart{display:none}
+ .mobile-dock{position:fixed;display:grid;grid-template-columns:repeat(5,1fr);left:0;right:0;bottom:0;height:68px;background:#fff;border-top:1px solid #e4e8df;z-index:25;padding:6px 5px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -7px 24px #152c1d12}
+ .mobile-dock a,.mobile-dock button{border:0;background:transparent;color:#526056;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:.68rem;font-weight:650}
+ .mobile-dock .dock-icon{font-size:1.25rem;line-height:1.3}
+ .mobile-dock .dock-cart{color:#8a6500}
+ .mobile-dock .dock-cart .count{background:var(--gold);color:#26351e}
+}
+.category-card{display:block;text-decoration:none;text-align:center}.category-card .product-art{height:125px;background:#fff}.category-card .product-art img{object-fit:contain;padding:8px}.category-name{padding:8px 5px 11px;font-weight:750;color:var(--green);font-size:.92rem}@media(max-width:760px){.category-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.category-card .product-art{height:92px}.category-name{font-size:.78rem;padding:6px 3px 9px}}
+/* About section: 16:9 branded box with the exact Shop product photos */
+.about-showcase{width:100%;aspect-ratio:16/9;min-height:220px;position:relative;overflow:hidden;border-radius:20px;border:1px solid #e5dfc9;background:radial-gradient(ellipse at 50% 42%,#fffdf5 0,#f4efdf 58%,#e5eadc 100%);display:flex;align-items:flex-start;justify-content:center;padding:5% 5% 0;box-shadow:0 12px 30px #173d2b12}
+.about-showcase:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,#ffffff55,transparent 48%,#dce6d555);pointer-events:none}
+.about-box{position:relative;z-index:1;width:43%;height:75%;border:2px solid #c7a85c;border-radius:9px 9px 13px 13px;background:linear-gradient(110deg,#f8f0d9,#fffdf3 48%,#e9ddb9);box-shadow:7px 12px 20px #1c35232b;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 8px 18px;text-align:center;color:#173d2b}
+.about-box:before{content:"";position:absolute;top:0;left:0;right:0;height:8px;background:repeating-linear-gradient(90deg,#b99a53 0 5px,#f8edce 5px 10px)}
+.about-box img{width:34%;height:42%;object-fit:contain;margin:5px auto 4px}
+.about-box strong{font-size:clamp(12px,2vw,20px);line-height:1.4}
+.about-box small{font-size:clamp(8px,1.1vw,11px);color:#79612e;margin-top:5px}
+.about-products{position:absolute;z-index:2;left:5%;right:5%;bottom:5%;display:grid;grid-template-columns:repeat(3,1fr);gap:3%;align-items:end}
+.about-products figure{margin:0;min-width:0;background:#fff;border:1px solid #e5e2d6;border-radius:10px;padding:5px 5px 3px;box-shadow:0 5px 13px #18342120;text-align:center}
+.about-products img{display:block;width:100%;height:clamp(52px,9vw,105px);object-fit:contain}
+.about-products figcaption{font-size:clamp(9px,1.25vw,13px);font-weight:800;color:#173d2b;padding:3px 0}
+@media(max-width:760px){.about-showcase{min-height:205px;border-radius:15px}.about-box{height:73%;width:44%}.about-products figure{padding:3px 3px 2px;border-radius:7px}.about-products img{height:66px}}
+@media(max-width:380px){.about-showcase{min-height:180px}.about-products img{height:54px}}
+</style></head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><img class="logo-img" src="https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/logo.png" alt="স্বাদের আমেজ লোগো"><span>স্বাদের আমেজ<small style="display:block;font-size:.68rem;font-weight:500;color:#6c7b70">খাঁটি স্বাদের বিশ্বস্ত ঠিকানা</small></span></a>
+<nav class="links"><a href="#products">পণ্যসমূহ</a><a href="#about">আমাদের সম্পর্কে</a><a href="#why">কেন আমরা</a><a href="#contact">যোগাযোগ</a></nav>
+<div class="nav-actions"><button class="btn cart" onclick="openCart()">🛒 ঝুড়ি <span class="count" id="cartCount">০</span></button><a class="btn" href="#products">কেনাকাটা</a></div>
+</div></header>
+<main>
+<div class="wrap hero"><div class="hero-box"><div class="hero-copy"><div class="eyebrow">প্রাকৃতিক স্বাদ • যত্নে বাছাই করা</div><h1>প্রতিটি স্বাদে থাকুক<br>মাটির মমতা</h1><p>খাঁটি জিনিস খেলেই বুঝবেন, স্বাদের আমেজ কেমন। খাঁটি খেজুরের গুড় ও বাছাই করা পণ্য পৌঁছে দিই আপনার ঘরে।</p><a class="btn" href="#products">পণ্য দেখুন&nbsp; →</a></div><div class="hero-art"><img class="gur-photo" src="https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/patali-gur.WEBP?v=3" alt="খেজুরের পাটালি গুড়"><div class="pack-mock"><div class="pack-seal">🌿</div><strong>স্বাদের আমেজ</strong><small>খাঁটি খেজুরের পাটালি গুড়</small><em>প্রাকৃতিক স্বাদ</em></div></div></div></div>
+<section id="categories"><div class="wrap"><div class="section-head"><div><h2>Featured Categories</h2><p>আমাদের বাছাই করা পণ্যের বিভাগ</p></div></div><div class="grid category-grid"><a class="product category-card" href="#products"><div class="product-art"><img src="https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/patali-gur.WEBP?v=4" alt="লম্বা পাটালি গুড়" loading="lazy"></div><div class="category-name">লম্বা পাটালি গুড়</div></a><a class="product category-card" href="#products"><div class="product-art"><img src="https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/gur-bag-1.jpg.WEBP?v=3" alt="ঝোলা গুড়" loading="lazy"></div><div class="category-name">ঝোলা গুড়</div></a><a class="product category-card" href="#products"><div class="product-art"><img src="https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/gur-bag-2.jpg.WEBP?v=3" alt="ফয়েল পাটালি গুড়" loading="lazy"></div><div class="category-name">ফয়েল পাটালি</div></a><a class="product category-card" href="#products"><div class="product-art"><img src="https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/new-gur-3.jpg.WEBP?v=1" alt="গোল পাটালি" loading="lazy"></div><div class="category-name">গোল পাটালি</div></a></div></div></section>
+
+<section id="products"><div class="wrap"><div class="section-head"><div><h2>জনপ্রিয় পণ্য</h2><p>ঝোলা গুড় ও ফয়েল পাটালিসহ আমাদের বাছাই করা পণ্য</p></div></div><div class="grid" id="productGrid"></div></div></section>
+<section id="new-arrivals"><div class="wrap"><div class="section-head"><div><h2>New Arrivals</h2></div></div><div class="arrival-window"><div class="arrival-track" id="arrivalTrack"><div class="arrival-slide"><a class="product category-card" href="#products"><div class="product-art"><img src="https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/new-arrival-1.webp.JPEG" alt="গোল পাটালি" loading="lazy"></div><div class="category-name">গোল পাটালি</div></a></div><div class="arrival-slide"><a class="product category-card" href="#products"><div class="product-art"><img src="https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/new-arrival-2.JPEG" alt="ঝোলা গুড়" loading="lazy"></div><div class="category-name">ঝোলা গুড়</div></a></div><div class="arrival-slide"><a class="product category-card" href="#products"><div class="product-art"><img src="https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/new-arrival-5.jpg" alt="ফয়েল পাটালি" loading="lazy"></div><div class="category-name">ফয়েল পাটালি</div></a></div><div class="arrival-slide"><a class="product category-card" href="#products"><div class="product-art"><img src="https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/new-arrival-6.jpg" alt="ফয়েল গোল ও ফয়েল পাটালি" loading="lazy"></div><div class="category-name">গোল ও ফয়েল পাটালি</div></a></div><div class="arrival-slide"><a class="product category-card" href="#products"><div class="product-art"><img src="https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/new-arrival-7.JPG" alt="গুড় তৈরির প্রক্রিয়া" loading="lazy"></div><div class="category-name">গুড় তৈরির প্রক্রিয়া</div></a></div><div class="arrival-slide"><a class="product category-card" href="#products"><div class="product-art"><img src="https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/new-arrival-8.JPG" alt="বিজ গুড়" loading="lazy"></div><div class="category-name">বিজ গুড়</div></a></div></div></div><div class="arrival-dots" id="arrivalDots" aria-label="New Arrivals ছবির পৃষ্ঠা"></div></div></section>
+<section class="about" id="about"><div class="wrap about-grid"><div><h2 style="color:var(--green);font-size:1.8rem">আমাদের সম্পর্কে</h2><p>“স্বাদের আমেজ” আপনাদের কাছে পৌঁছে দিতে চায় পরিচিত মাটির খাঁটি স্বাদ। পণ্যের মান, সততা এবং যত্নশীল সেবাকে আমরা গুরুত্ব দিই। প্রতিটি অর্ডার আমাদের কাছে একটি বিশ্বাসের দায়িত্ব।</p></div><div class="about-showcase" aria-label="স্বাদের আমেজের বক্স ও তিন ধরনের গুড়">
+  <div class="about-box"><img src="https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/logo.png" alt="স্বাদের আমেজের আসল লোগো"><strong>পাটালি গুড়</strong><small>খাঁটি স্বাদ • যত্নে বাছাই</small></div>
+  <div class="about-products">
+    <figure><img src="https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/patali-gur.WEBP?v=4" alt="Shop-এর পাটালি গুড়"><figcaption>পাটালি</figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/new-gur-3.jpg.WEBP?v=1" alt="Shop-এর গোল পাটালি"><figcaption>গোল পাটালি</figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/gur-bag-1.jpg.WEBP?v=3" alt="Shop-এর ঝোলা গুড়"><figcaption>ঝোলা গুড়</figcaption></figure>
+  </div>
+</div></div></section>
+<section id="why"><div class="wrap"><div class="section-head"><div><h2>কেন আমাদের কাছ থেকে কিনবেন?</h2><p>বিশ্বাস ও মান—দুটিই আমাদের অঙ্গীকার</p></div></div><div class="features"><div class="feature">🌱<b>যত্নে বাছাই</b><span class="muted">মান যাচাই করে পণ্য নির্বাচন।</span></div><div class="feature">📦<b>নিরাপদ প্যাকেজিং</b><span class="muted">পণ্য ভালোভাবে পৌঁছে দিতে যত্নশীল প্যাকেজিং।</span></div><div class="feature">🤝<b>সহজ অর্ডার</b><span class="muted">ক্যাশ অন ডেলিভারিতে সহজ কেনাকাটা।</span></div></div></div></section>
+<section><div class="wrap"><div class="section-head"><div><h2>ক্রেতাদের মতামত</h2><p>আপনাদের সন্তুষ্টিই আমাদের অনুপ্রেরণা</p></div></div><div class="reviews"><div class="review"><div class="stars">★★★★★</div>“পণ্যের মান ভালো লেগেছে। আবার অর্ডার করব।”<br><b>— একজন সম্মানিত ক্রেতা</b></div><div class="review"><div class="stars">★★★★★</div>“অর্ডার করা সহজ, ব্যবহারও বেশ ভালো।”<br><b>— একজন সম্মানিত ক্রেতা</b></div><div class="review"><div class="stars">★★★★★</div>“স্বাদের আমেজের জন্য শুভকামনা।”<br><b>— একজন সম্মানিত ক্রেতা</b></div></div><p class="notice">নোট: প্রকাশের আগে এই নমুনা মতামতগুলোর জায়গায় প্রকৃত ক্রেতার অনুমতিপ্রাপ্ত রিভিউ বসাবেন।</p></div></section>
+<section class="contact" id="contact"><div class="wrap"><h2>যোগাযোগ করুন</h2><p>পণ্য, ডেলিভারি বা অর্ডার সম্পর্কে জানতে আমাদের সঙ্গে কথা বলুন।</p><p>WhatsApp: <b id="phoneLabel">01865863312</b></p><p>ইমেইল: <a href="mailto:shaderamej@gmail.com"><b>shaderamej@gmail.com</b></a></p><a class="btn" id="waLink" href="#" target="_blank" rel="noopener">WhatsApp-এ অর্ডার করুন</a></div></section>
+</main><button class="float-cart" onclick="openCart()" aria-label="শপিং কার্ট">🛒<span class="count" id="floatCartCount">০</span></button><nav class="mobile-dock" aria-label="মোবাইল মেনু"><a href="#products"><span class="dock-icon">▦</span>শপ</a><a href="#about"><span class="dock-icon">♡</span>আমাদের কথা</a><a class="dock-home" href="#" aria-label="হোম"><img src="https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/logo.png" alt="স্বাদের আমেজ লোগো"><span>হোম</span></a><a class="dock-contact" href="#contact"><span class="dock-icon">☏</span>যোগাযোগ</a><button class="dock-cart" onclick="openCart()"><span class="dock-icon">🛒</span>ঝুড়ি <span class="count" id="dockCartCount">০</span></button></nav><footer>© <span id="year"></span> স্বাদের আমেজ। সর্বস্বত্ব সংরক্ষিত।</footer>
+<div class="modal-bg" id="modalBg"><div class="modal" id="modal"></div></div>
+<script>
+const CONFIG={whatsapp:"8801865863312",adminEmail:"shaderamej@gmail.com",currency:"৳"};
+const PRODUCTS=[
+{id:"patali",name:"খাঁটি খেজুরের পাটালি গুড়",category:"পাটালি গুড়",price:400,unit:"",image:"https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/patali-gur.WEBP?v=4",desc:"খেজুরের ঐতিহ্যবাহী পাটালি গুড়।"},
+{id:"jhola",name:"খাঁটি খেজুরের ঝোলা গুড়",category:"ঝোলা গুড়",price:280,unit:"",image:"https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/gur-bag-1.jpg.WEBP?v=3",desc:"খাঁটি খেজুরের ঝোলা গুড়।"},
+{id:"foil",name:"ফয়েল পাটালি গুড়",category:"ফয়েল পাটালি",price:320,unit:"",image:"https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/gur-bag-2.jpg.WEBP?v=3",desc:"যত্নে মোড়ানো খেজুরের ফয়েল পাটালি।"},
+{id:"gol",name:"গোল পাটালি গুড়",category:"গোল পাটালি",price:280,unit:"",image:"https://raw.githubusercontent.com/shader-amej/shaderamej-shop/main/new-gur-3.jpg.WEBP?v=1",desc:"খাঁটি খেজুরের গোল পাটালি গুড়।"}
+];
+let cart=[];
+const bn=n=>String(n).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);
+function money(n){return CONFIG.currency+bn(n)}
+function renderProducts(){document.getElementById("productGrid").innerHTML=PRODUCTS.map(p=>`<article class="product popular-card"><div class="product-art"><img src="${p.image}" alt="${p.name}" loading="lazy"></div><div class="product-info"><h3>${p.name}</h3><div class="price">${money(p.price)}</div><div class="product-actions"><a class="btn order-now" href="https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent("আসসালামু আলাইকুম, "+p.name+" অর্ডার করতে চাই। দাম: "+money(p.price))}" target="_blank" rel="noopener">Order Now</a><button class="btn basket-btn" type="button" data-id="${p.id}" onclick="addCart(this.dataset.id)" aria-label="কার্টে যোগ করুন">🛒</button></div></div></article>`).join("")}
+function addCart(id){let p=PRODUCTS.find(x=>x.id===id),x=cart.find(x=>x.id===id);if(x)x.qty++;else cart.push({id,qty:1});updateCount();toast(p.name+" কার্টে যোগ হয়েছে");}
+function buyNow(id){cart=[{id,qty:1}];updateCount();checkout()}
+function updateCount(){let n=bn(cart.reduce((s,x)=>s+x.qty,0));["cartCount","floatCartCount","dockCartCount"].forEach(id=>{let el=document.getElementById(id);if(el)el.textContent=n})}
+function showModal(html){document.getElementById("modal").innerHTML=html;document.getElementById("modalBg").style.display="flex"}
+function closeModal(){document.getElementById("modalBg").style.display="none"}
+function openCart(){if(!cart.length){showModal('<h2>আপনার কার্ট খালি</h2><p>পছন্দের পণ্য কার্টে যোগ করুন।</p><div class="modal-actions"><button class="btn" onclick="closeModal()">ঠিক আছে</button></div>');return}
+let rows=cart.map(x=>{let p=PRODUCTS.find(y=>y.id===x.id);return `<div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:12px 0"><div><b>${p.name}</b><div class="muted">${money(p.price)}</div></div><div><button class="btn outline" onclick="changeQty('${p.id}',-1)">−</button> ${bn(x.qty)} <button class="btn outline" onclick="changeQty('${p.id}',1)">+</button></div></div>`}).join("");
+showModal(`<h2>আপনার শপিং কার্ট</h2>${rows}<h3>মোট: ${money(total())}</h3><div class="modal-actions"><button class="btn outline" onclick="closeModal()">কেনাকাটা চালিয়ে যান</button><button class="btn" onclick="checkout()">চেকআউট</button></div>`)}
+function changeQty(id,d){let x=cart.find(x=>x.id===id);x.qty+=d;if(x.qty<=0)cart=cart.filter(y=>y.id!==id);updateCount();openCart()}
+function total(){return cart.reduce((s,x)=>s+PRODUCTS.find(p=>p.id===x.id).price*x.qty,0)}
+function checkout(){if(!cart.length)return;let items=cart.map(x=>{let p=PRODUCTS.find(y=>y.id===x.id);return {productId:p.id,name:p.name,unit:p.unit,price:p.price,quantity:x.qty,lineTotal:p.price*x.qty}});showModal(`<h2>অর্ডার সম্পন্ন করুন</h2><p class="muted">পেমেন্ট: ক্যাশ অন ডেলিভারি</p><form id="orderForm"><div class="field"><label>আপনার নাম *</label><input name="name" required maxlength="100" placeholder="সম্পূর্ণ নাম"></div><div class="field"><label>মোবাইল নম্বর *</label><input name="phone" required inputmode="tel" maxlength="20" placeholder="01XXXXXXXXX"></div><div class="field"><label>সম্পূর্ণ ঠিকানা *</label><textarea name="address" required maxlength="500" placeholder="গ্রাম/এলাকা, উপজেলা, জেলা"></textarea></div><div class="field"><label>বিশেষ নির্দেশনা (ঐচ্ছিক)</label><textarea name="note" maxlength="300"></textarea></div><div><b>অর্ডারের মোট: ${money(total())}</b></div><p class="notice">অর্ডারটি WhatsApp-এ তৈরি হবে। WhatsApp খুলে Send চাপলেই অর্ডার আমাদের কাছে পৌঁছাবে।</p><div class="modal-actions"><button type="button" class="btn outline" onclick="openCart()">ফিরে যান</button><button class="btn" type="submit">অর্ডার কনফার্ম</button></div></form>`);document.getElementById("orderForm").onsubmit=submitOrder}
+function submitOrder(e){e.preventDefault();let f=new FormData(e.target);let name=f.get("name").trim(),phone=f.get("phone").trim(),address=f.get("address").trim(),note=f.get("note").trim();let lines=cart.map(x=>{let p=PRODUCTS.find(y=>y.id===x.id);return p.name+" ("+p.unit+") × "+bn(x.qty)+" = "+money(p.price*x.qty)});let message="আসসালামু আলাইকুম, স্বাদের আমেজ থেকে অর্ডার করতে চাই।%0A%0Aনাম: "+encodeURIComponent(name)+"%0Aমোবাইল: "+encodeURIComponent(phone)+"%0Aঠিকানা: "+encodeURIComponent(address)+"%0A%0Aপণ্য:%0A"+encodeURIComponent(lines.join("\\n"))+"%0A%0Aমোট: "+encodeURIComponent(money(total()))+"%0Aপেমেন্ট: ক্যাশ অন ডেলিভারি%0Aবিশেষ নির্দেশনা: "+encodeURIComponent(note||"নেই");let url="https://wa.me/"+CONFIG.whatsapp+"?text="+message;window.open(url,"_blank","noopener");showModal('<h2>WhatsApp-এ অর্ডার পাঠান</h2><p>আপনার অর্ডারের তথ্য WhatsApp-এ তৈরি হয়েছে। WhatsApp খুললে <b>Send</b> চাপুন, তাহলেই অর্ডারটি আমাদের কাছে যাবে।</p><div class="modal-actions"><button class="btn" onclick="closeModal()">ঠিক আছে</button></div>');}
+function toast(t){let n=document.createElement("div");n.textContent=t;n.style="position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#173d2b;color:white;padding:12px 18px;border-radius:10px;z-index:50";document.body.append(n);setTimeout(()=>n.remove(),2200)}
+document.getElementById("year").textContent=new Date().getFullYear();
+if(CONFIG.whatsapp.match(/^8801\d{9}$/)){document.getElementById("phoneLabel").textContent="01865863312";document.getElementById("waLink").href="https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent("আসসালামু আলাইকুম, স্বাদের আমেজ থেকে পণ্য অর্ডার করতে চাই।")}else{document.getElementById("waLink").href="https://wa.me/?text="+encodeURIComponent("স্বাদের আমেজ থেকে অর্ডার করতে চাই।")}
+renderProducts();
+
+const arrivalTrack=document.getElementById("arrivalTrack");
+const arrivalSlides=[...arrivalTrack.children];
+const arrivalDots=document.getElementById("arrivalDots");
+let arrivalIndex=0;
+function showArrival(i){
+  arrivalIndex=i;
+  arrivalTrack.style.transform="translate3d(-"+(arrivalIndex*arrivalSlides[0].getBoundingClientRect().width+(arrivalIndex*parseFloat(getComputedStyle(arrivalTrack).gap||0)))+"px,0,0)";
+  [...arrivalDots.children].forEach((dot,n)=>{dot.classList.toggle("active",n===arrivalIndex);dot.setAttribute("aria-current",n===arrivalIndex?"true":"false")});
+}
+arrivalSlides.forEach((slide,i)=>{
+  const dot=document.createElement("button");
+  dot.type="button";
+  dot.className="arrival-dot"+(i===0?" active":"");
+  dot.setAttribute("aria-label","ছবি "+(i+1));
+  dot.addEventListener("click",()=>showArrival(i));
+  arrivalDots.appendChild(dot);
+});
+window.addEventListener("resize",()=>showArrival(arrivalIndex));
+if(arrivalSlides.length>3){setInterval(()=>showArrival((arrivalIndex+1)%(arrivalSlides.length-2)),2000)}
+
+</script>
+<style>
+/* Final green typography and green-gradient Order Now button */
+#productGrid .popular-card,
+#productGrid .popular-card .product-info,
+#productGrid .popular-card h3,
+#productGrid .popular-card .price,
+#productGrid .popular-card .muted,
+#productGrid .popular-card .tag{color:var(--green)!important}
+#productGrid .popular-card .order-now{
+  background:linear-gradient(135deg,#173d2b 0%,#2f7650 52%,#438d60 100%)!important;
+  color:#fff!important;
+  border:0!important;
+  box-shadow:0 5px 13px #173d2b26;
+}
+#productGrid .popular-card .basket-btn{
+  background:var(--gold)!important;
+  color:#26351e!important;
+  border:1px solid var(--gold-deep)!important;
+}
+</style>
+
+
+<style>
+/* New Arrivals image slider */
+.arrival-window{overflow:hidden;border-radius:18px;background:#fff;border:1px solid var(--line);padding:12px}
+.arrival-track{display:flex;gap:12px;transition:transform .65s ease;will-change:transform}
+.arrival-slide{flex:0 0 100%;height:230px;border-radius:13px;overflow:hidden;background:#f1eddf}
+.arrival-slide{position:relative}.arrival-slide img{width:100%;height:calc(100% - 38px);display:block;object-fit:contain}.arrival-name{height:38px;display:grid;place-items:center;color:var(--green);font-weight:800;background:#fff}
+@media(min-width:761px){.arrival-slide{flex-basis:100%;height:320px}}
+@media(max-width:480px){.arrival-window{padding:8px}.arrival-slide{height:190px}}
+</style>
+
+</body></html>
+<style>
+.popular-card,.popular-card .product-info,.popular-card h3,.popular-card .price{color:var(--green)}
+.popular-card .product-info{text-align:center}
+.popular-card h3{margin:2px 0 8px;font-size:1.02rem;line-height:1.45}
+.popular-card .price{margin:6px 0 12px;font-weight:800}
+.popular-card .product-actions{display:flex;flex-direction:row;align-items:center;gap:7px}
+.popular-card .order-now{flex:1;background:var(--green);color:#fff}
+.popular-card .basket-btn{width:42px;min-width:42px;padding:9px 0;background:#eaf1e9;color:var(--green);border:1px solid #cbdacb;font-size:1rem}
+.popular-card .product-art{background:#fff}
+</style>
+
+
+<style>
+/* Product card layout and deep green typography */
+#productGrid .popular-card .product-info,
+#productGrid .popular-card h3,
+#productGrid .popular-card .price,
+.category-card .category-name {
+  color:#123522!important;
+}
+#productGrid .popular-card .product-actions {
+  display:flex!important;
+  flex-direction:row!important;
+  align-items:center!important;
+  gap:6px!important;
+  flex-wrap:nowrap!important;
+}
+#productGrid .popular-card .product-actions .order-now {
+  flex:1 1 auto!important;
+  width:auto!important;
+  min-width:0!important;
+  padding:9px 5px!important;
+  white-space:nowrap!important;
+  font-size:clamp(10px, 2.8vw, 13px)!important;
+  line-height:1.2!important;
+}
+#productGrid .popular-card .product-actions .basket-btn {
+  flex:0 0 34px!important;
+  width:34px!important;
+  min-width:34px!important;
+  height:36px!important;
+  padding:0!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+}
+</style>
+
+
+<style>
+/* Refined mobile bottom navigation */
+@media(max-width:760px){
+ .mobile-dock a,.mobile-dock button{color:#123522!important;font-weight:750!important}
+ .mobile-dock .dock-icon{color:#123522!important}
+ .mobile-dock .dock-contact{color:#176b3a!important}
+ .mobile-dock .dock-contact .dock-icon{color:#176b3a!important}
+ .mobile-dock .dock-home{gap:1px!important;color:#123522!important}
+ .mobile-dock .dock-home img{width:36px;height:36px;object-fit:contain;border-radius:50%;background:#fff;border:2px solid #176b3a;padding:2px}
+ .mobile-dock .dock-home span{font-size:.68rem;line-height:1.1}
+ .mobile-dock .dock-cart{color:#176b3a!important}
+ .mobile-dock .dock-cart .dock-icon{color:#176b3a!important}
+ .mobile-dock .dock-cart .count{background:var(--gold)!important;color:#26351e!important}
+}
+</style>
+
+<style>
+/* New Arrivals: three complete white cards visible together */
+#new-arrivals .arrival-window{width:100%;max-width:760px;margin:0 auto;overflow:hidden;padding:0;background:transparent;border:0;border-radius:0}
+#new-arrivals .arrival-track{display:flex;width:100%;gap:12px;transition:transform .65s ease;will-change:transform}
+#new-arrivals .arrival-slide{flex:0 0 calc((100% - 24px)/3);min-width:0;height:auto;background:transparent;border-radius:14px;overflow:hidden;display:flex}
+#new-arrivals .arrival-slide .category-card{width:100%;min-width:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 7px 20px #173d2b09}
+#new-arrivals .arrival-slide .product-art{height:190px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#new-arrivals .arrival-slide .product-art img{width:100%;height:100%;object-fit:contain;padding:6px;display:block}
+#new-arrivals .arrival-slide .category-name{background:#fff;padding:9px 4px 12px;font-size:.92rem;line-height:1.4}
+#new-arrivals .arrival-dots{display:flex;justify-content:center;align-items:center;gap:8px;margin:14px auto 0}
+#new-arrivals .arrival-dot{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:#cbd5cb;cursor:pointer;transition:all .2s}
+#new-arrivals .arrival-dot.active{width:22px;border-radius:8px;background:var(--green)}
+@media(max-width:760px){
+ #new-arrivals .arrival-window{max-width:100%}
+ #new-arrivals .arrival-track{gap:7px}
+ #new-arrivals .arrival-slide{flex-basis:calc((100% - 14px)/3)}
+ #new-arrivals .arrival-slide .product-art{height:125px}
+ #new-arrivals .arrival-slide .product-art img{padding:3px}
+ #new-arrivals .arrival-slide .category-name{font-size:.76rem;padding:7px 2px 9px}
+}
+@media(max-width:380px){
+ #new-arrivals .arrival-track{gap:5px}
+ #new-arrivals .arrival-slide{flex-basis:calc((100% - 10px)/3)}
+ #new-arrivals .arrival-slide .product-art{height:105px}
+ #new-arrivals .arrival-slide .category-name{font-size:.7rem}
+}
+</style>
+
+<style>
+/* Featured Categories: single horizontal swipe row */
+#categories .category-grid{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;gap:9px!important;scroll-snap-type:x mandatory!important;-webkit-overflow-scrolling:touch!important;scrollbar-width:none!important;padding:2px 1px 10px!important}
+#categories .category-grid::-webkit-scrollbar{display:none!important}
+#categories .category-grid .category-card{flex:0 0 calc((100% - 18px)/3)!important;min-width:0!important;scroll-snap-align:start!important}
+@media(min-width:761px){#categories .category-grid .category-card{flex-basis:calc((100% - 27px)/4)!important}}
+</style>
+
+
+<style>
+/* Luxury tabletop presentation; original Shop logo and product photos remain untouched */
+#about .about-showcase{
+  aspect-ratio:16/9;
+  min-height:260px;
+  padding:0;
+  align-items:flex-start;
+  border:2px solid #b99a57;
+  border-radius:18px;
+  background:
+    radial-gradient(ellipse at 50% 20%,#66805b 0%,#284c35 43%,#102b1e 100%);
+  box-shadow:0 18px 38px #102b1e35,inset 0 0 0 5px #f2e5c333;
+}
+#about .about-showcase:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:0;
+  background:
+    radial-gradient(ellipse at 50% 28%,#f5df9a55 0%,transparent 48%),
+    linear-gradient(180deg,transparent 0 57%,#4a2c17 57%,#6b4425 62%,#3d2415 100%),
+    repeating-linear-gradient(4deg,transparent 0 19px,#e4bd7650 20px,#2b1a1055 22px,transparent 26px);
+}
+#about .about-box{
+  position:absolute;
+  top:7%;
+  left:50%;
+  transform:translateX(-50%);
+  width:38%;
+  height:65%;
+  border:2px solid #d8bd76;
+  border-radius:8px 8px 12px 12px;
+  background:linear-gradient(110deg,#f7e9c6,#fff9e8 48%,#ddc48d);
+  box-shadow:0 13px 22px #081b11a8,inset 0 0 0 5px #fff7df88;
+  padding:8px;
+}
+#about .about-box:after{
+  content:"";
+  position:absolute;
+  left:7%;right:7%;bottom:7%;
+  height:5px;border-radius:5px;
+  background:linear-gradient(90deg,#b48b3e,#f4dfa7,#b48b3e);
+}
+#about .about-box img{
+  width:31%;height:43%;object-fit:contain;
+  filter:drop-shadow(0 2px 3px #44351b30);
+}
+#about .about-box strong{color:#173d2b;text-shadow:0 1px #fff}
+#about .about-box small{color:#6c5120}
+#about .about-products{
+  left:7%;right:7%;bottom:5%;
+  gap:4%;
+  align-items:end;
+}
+#about .about-products figure{
+  background:linear-gradient(145deg,#fffdf7,#f3ead5);
+  border:1px solid #d9c28c;
+  border-radius:10px;
+  padding:5px 6px 3px;
+  box-shadow:0 8px 17px #07170fc2;
+}
+#about .about-products img{
+  height:clamp(58px,10vw,112px);
+  object-fit:contain;
+}
+#about .about-products figcaption{
+  color:#173d2b;
+  font-weight:850;
+}
+@media(max-width:760px){
+  #about .about-showcase{min-height:220px}
+  #about .about-box{width:42%;height:62%;top:8%}
+  #about .about-products{left:5%;right:5%;bottom:5%;gap:3%}
+  #about .about-products img{height:68px}
+}
+@media(max-width:380px){
+  #about .about-showcase{min-height:190px}
+  #about .about-products img{height:55px}
+}
+</style>
