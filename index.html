@@ -71,6 +71,7 @@ body{padding-bottom:0}
 <main>
 <div class="wrap hero"><div class="hero-box"><div class="hero-copy"><div class="eyebrow">প্রাকৃতিক স্বাদ • যত্নে বাছাই করা</div><h1>প্রতিটি স্বাদে থাকুক<br>মাটির মমতা</h1><p>খাঁটি জিনিস খেলেই বুঝবেন, স্বাদের আমেজ কেমন। খাঁটি খেজুরের গুড় ও বাছাই করা পণ্য পৌঁছে দিই আপনার ঘরে।</p><a class="btn" href="#products">পণ্য দেখুন&nbsp; →</a></div><div class="hero-art"><img class="gur-photo" src="patali-gur.WEBP?v=3" alt="খেজুরের পাটালি গুড়"><div class="pack-mock"><div class="pack-seal">🌿</div><strong>স্বাদের আমেজ</strong><small>খাঁটি খেজুরের পাটালি গুড়</small><em>প্রাকৃতিক স্বাদ</em></div></div></div></div>
 <section id="categories"><div class="wrap"><div class="section-head"><div><h2>Featured Categories</h2><p>আমাদের বাছাই করা পণ্যের বিভাগ</p></div></div><div class="grid category-grid"><a class="product category-card" href="#products"><div class="product-art"><img src="patali-gur.WEBP?v=4" alt="পাটালি গুড়" loading="lazy"></div><div class="category-name">পাটালি গুড়</div></a><a class="product category-card" href="#products"><div class="product-art"><img src="gur-bag-1.jpg.WEBP?v=3" alt="ঝোলা গুড়" loading="lazy"></div><div class="category-name">ঝোলা গুড়</div></a><a class="product category-card" href="#products"><div class="product-art"><img src="gur-bag-2.jpg.WEBP?v=3" alt="ফয়েল পাটালি গুড়" loading="lazy"></div><div class="category-name">ফয়েল পাটালি</div></a><a class="product category-card" href="#products"><div class="product-art"><img src="new-gur-3.jpg.WEBP?v=1" alt="গোল পাটালি" loading="lazy"></div><div class="category-name">গোল পাটালি</div></a></div></div></section>
+<section id="new-arrivals"><div class="wrap"><div class="section-head"><div><h2>New Arrivals</h2><p>নতুন আসা পণ্যগুলো দেখুন</p></div></div><div class="arrival-window"><div class="arrival-track" id="arrivalTrack"><div class="arrival-slide"><img src="new-arrival-1.webp.JPEG" alt="নতুন পণ্য" loading="lazy"></div></div></div></div></section>
 <section id="products"><div class="wrap"><div class="section-head"><div><h2>জনপ্রিয় পণ্য</h2><p>ঝোলা গুড় ও ফয়েল পাটালিসহ আমাদের বাছাই করা পণ্য</p></div></div><div class="grid" id="productGrid"></div></div></section>
 <section class="about" id="about"><div class="wrap about-grid"><div><h2 style="color:var(--green);font-size:1.8rem">আমাদের সম্পর্কে</h2><p>“স্বাদের আমেজ” আপনাদের কাছে পৌঁছে দিতে চায় পরিচিত মাটির খাঁটি স্বাদ। পণ্যের মান, সততা এবং যত্নশীল সেবাকে আমরা গুরুত্ব দিই। প্রতিটি অর্ডার আমাদের কাছে একটি বিশ্বাসের দায়িত্ব।</p></div><div class="about-card">🌾🍯<div style="font-size:1rem;font-weight:700;margin-top:12px">খাঁটি স্বাদ, আন্তরিকতায় ভরা</div></div></div></section>
 <section id="why"><div class="wrap"><div class="section-head"><div><h2>কেন আমাদের কাছ থেকে কিনবেন?</h2><p>বিশ্বাস ও মান—দুটিই আমাদের অঙ্গীকার</p></div></div><div class="features"><div class="feature">🌱<b>যত্নে বাছাই</b><span class="muted">মান যাচাই করে পণ্য নির্বাচন।</span></div><div class="feature">📦<b>নিরাপদ প্যাকেজিং</b><span class="muted">পণ্য ভালোভাবে পৌঁছে দিতে যত্নশীল প্যাকেজিং।</span></div><div class="feature">🤝<b>সহজ অর্ডার</b><span class="muted">ক্যাশ অন ডেলিভারিতে সহজ কেনাকাটা।</span></div></div></div></section>
@@ -106,6 +107,12 @@ function toast(t){let n=document.createElement("div");n.textContent=t;n.style="p
 document.getElementById("year").textContent=new Date().getFullYear();
 if(CONFIG.whatsapp.match(/^8801\d{9}$/)){document.getElementById("phoneLabel").textContent="01865863312";document.getElementById("waLink").href="https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent("আসসালামু আলাইকুম, স্বাদের আমেজ থেকে পণ্য অর্ডার করতে চাই।")}else{document.getElementById("waLink").href="https://wa.me/?text="+encodeURIComponent("স্বাদের আমেজ থেকে অর্ডার করতে চাই।")}
 renderProducts();
+
+const arrivalTrack=document.getElementById("arrivalTrack");
+const arrivalSlides=[...arrivalTrack.children];
+let arrivalIndex=0;
+if(arrivalSlides.length>1){setInterval(()=>{arrivalIndex=(arrivalIndex+1)%arrivalSlides.length;arrivalTrack.style.transform="translateX(-"+(arrivalIndex*100)+"%)"},2000)}
+
 </script>
 <style>
 /* Final green typography and green-gradient Order Now button */
@@ -126,6 +133,17 @@ renderProducts();
   color:#26351e!important;
   border:1px solid var(--gold-deep)!important;
 }
+</style>
+
+
+<style>
+/* New Arrivals image slider */
+.arrival-window{overflow:hidden;border-radius:18px;background:#fff;border:1px solid var(--line);padding:12px}
+.arrival-track{display:flex;gap:12px;transition:transform .65s ease;will-change:transform}
+.arrival-slide{flex:0 0 100%;height:230px;border-radius:13px;overflow:hidden;background:#f1eddf}
+.arrival-slide img{width:100%;height:100%;display:block;object-fit:contain}
+@media(min-width:761px){.arrival-slide{flex-basis:48%;height:260px}}
+@media(max-width:480px){.arrival-window{padding:8px}.arrival-slide{height:190px}}
 </style>
 
 </body></html>
